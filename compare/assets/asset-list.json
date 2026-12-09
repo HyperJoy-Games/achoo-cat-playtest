@@ -1,0 +1,235 @@
+{
+    "version": 1,
+    "assets": [
+        {
+            "key": "ui",
+            "type": "atlas",
+            "url": "atlases/ui.png",
+            "data": "atlases/ui.json",
+            "group": "main"
+        },
+        {
+            "key": "advent",
+            "type": "atlas",
+            "url": "atlases/advent.png",
+            "data": "atlases/advent.json",
+            "group": "demand"
+        },
+        {
+            "key": "sfx-sneeze",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-sneeze.ogg",
+                "audio/sfx/sfx-sneeze.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-bounce",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-bounce.ogg",
+                "audio/sfx/sfx-bounce.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-perfect",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-perfect.ogg",
+                "audio/sfx/sfx-perfect.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-miss",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-miss.ogg",
+                "audio/sfx/sfx-miss.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-thud",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-thud.ogg",
+                "audio/sfx/sfx-thud.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-meow",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-meow.ogg",
+                "audio/sfx/sfx-meow.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-whiff",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-whiff.ogg",
+                "audio/sfx/sfx-whiff.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-woof",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-woof.ogg",
+                "audio/sfx/sfx-woof.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-pop",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-pop.ogg",
+                "audio/sfx/sfx-pop.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-boing",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-boing.ogg",
+                "audio/sfx/sfx-boing.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-whoosh-1",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-whoosh-1.ogg",
+                "audio/sfx/sfx-whoosh-1.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-whoosh-2",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-whoosh-2.ogg",
+                "audio/sfx/sfx-whoosh-2.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-whoosh-3",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-whoosh-3.ogg",
+                "audio/sfx/sfx-whoosh-3.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-charge",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-charge.ogg",
+                "audio/sfx/sfx-charge.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-miss-funny",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-miss-funny.ogg",
+                "audio/sfx/sfx-miss-funny.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-streak-1",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-streak-1.ogg",
+                "audio/sfx/sfx-streak-1.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-streak-2",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-streak-2.ogg",
+                "audio/sfx/sfx-streak-2.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-streak-3",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-streak-3.ogg",
+                "audio/sfx/sfx-streak-3.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-streak-4",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-streak-4.ogg",
+                "audio/sfx/sfx-streak-4.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-lose",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-lose.ogg",
+                "audio/sfx/sfx-lose.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-launch-thump",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-launch-thump.ogg",
+                "audio/sfx/sfx-launch-thump.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-bounce-perfect",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-bounce-perfect.ogg",
+                "audio/sfx/sfx-bounce-perfect.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-bounce-good",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-bounce-good.ogg",
+                "audio/sfx/sfx-bounce-good.mp3"
+            ],
+            "group": "main"
+        },
+        {
+            "key": "sfx-bounce-ok",
+            "type": "audio",
+            "url": [
+                "audio/sfx/sfx-bounce-ok.ogg",
+                "audio/sfx/sfx-bounce-ok.mp3"
+            ],
+            "group": "main"
+        }
+    ]
+}

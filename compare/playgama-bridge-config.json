@@ -1,0 +1,19 @@
+{
+    "advertisement": {
+        "interstitial": {
+            "preloadOnStart": "level_end",
+            "placementFallback": "level_end",
+            "placements": [
+                { "id": "level_end" },
+                { "id": "game_over" }
+            ]
+        },
+        "rewarded": {
+            "placementFallback": "reward",
+            "placements": [
+                { "id": "reward" },
+                { "id": "advent_catchup" }
+            ]
+        }
+    }
+}
